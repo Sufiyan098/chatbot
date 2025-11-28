@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+openai
+qdrant-client
+python-dotenv
+requests
+psycopg2-binary
+sqlalchemy
+alembic
+asyncpg
+python-multipart
+pydantic
+aiohttp

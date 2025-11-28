@@ -1,0 +1,11 @@
+Introduction
+
+This is a sample book used to demo the RAG chatbot. It includes several facts and descriptions that the chatbot can retrieve and answer questions about.
+
+Chapter 1: Foundations
+
+RAG means retrieval-augmented generation — the system retrieves passages from a vector store and then generates answers grounded on those passages so that the LLM's output can be traced to book content.
+
+Chapter 2: Design
+
+The architecture uses a vector store (Qdrant) for semantic retrieval and a conversational model (OpenAI) for generation. We also use a relational DB (Neon Postgres) for tracking metadata and chunks.

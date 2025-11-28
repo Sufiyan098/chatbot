@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Book RAG Chat Widget</title>
+    <style>
+      .chatbox { border: 1px solid #ddd; padding: 12px; width: 360px;}
+      .messages { height: 240px; overflow: auto; border: 1px solid #eee; padding: 8px; }
+      .message { margin: 8px 0; }
+      .user { color: #0b5; }
+      .assistant { color: #05b; }
+    </style>
+  </head>
+  <body>
+    <div class="chatbox">
+      <div class="messages" id="messages"></div>
+      <textarea placeholder="Ask a question about the book..." id="question" rows="3" style="width:100%"></textarea>
+      <div style="margin-top: 8px;">
+        <button id="send">Ask</button>
+        <button id="askSelected">Ask About Selection</button>
+      </div>
+    </div>
+
+    <script src="chat_widget.js"></script>
+  </body>
+</html>
